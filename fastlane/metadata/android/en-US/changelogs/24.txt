@@ -1,0 +1,1 @@
+Two editions of one source: the one for F-Droid has no updater of its own and asks for no leave to install apps.

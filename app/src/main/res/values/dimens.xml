@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A widget holds its drawing twice, for a light and for a dark screen
+     (ArtPainter): these say which of the two is seen, and values-night has
+     them the other way round. -->
+<resources>
+    <item name="art_light" format="float" type="dimen">1</item>
+    <item name="art_dark" format="float" type="dimen">0</item>
+</resources>

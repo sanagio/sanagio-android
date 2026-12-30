@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page">#131618</color>
+    <color name="surface">#1c2124</color>
+    <color name="text">#e8eae6</color>
+    <color name="muted">#9ba39e</color>
+    <color name="accent">#5fb58a</color>
+    <color name="on_accent">#10231a</color>
+    <color name="ring_track">#223a2e</color>
+    <color name="warn">#d9a441</color>
+    <color name="over">#e08a3c</color>
+    <color name="danger">#e07a6e</color>
+    <color name="protein">#7fa6de</color>
+    <color name="carbs">#ddaa55</color>
+    <color name="fat">#e07a6e</color>
+    <color name="water">#5aa7e0</color>
+</resources>

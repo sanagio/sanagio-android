@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The diary's default colours (forest), as its stylesheet has them. -->
+<resources>
+    <color name="page">#f4f6f3</color>
+    <color name="surface">#ffffff</color>
+    <color name="text">#1c211e</color>
+    <color name="muted">#646a66</color>
+    <color name="accent">#2f6f4e</color>
+    <color name="on_accent">#ffffff</color>
+    <color name="ring_track">#e0efe6</color>
+    <color name="warn">#a8761f</color>
+    <color name="over">#c86a12</color>
+    <color name="danger">#b4463a</color>
+    <color name="backdrop">#8c101412</color>
+    <color name="protein">#3b6fb6</color>
+    <color name="carbs">#c98a2b</color>
+    <color name="fat">#b4463a</color>
+    <color name="water">#3b8fd0</color>
+</resources>

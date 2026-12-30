@@ -1,0 +1,1 @@
+A tap on Today's tab from another day leads back to today.

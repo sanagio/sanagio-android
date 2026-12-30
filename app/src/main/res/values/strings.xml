@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Sanagio</string>
+    <string name="version_line" translatable="false">%1$s %2$s (%3$d)</string>
+    <string name="version_line_commit" translatable="false">%1$s %2$s (%3$d) · %4$s</string>
+
+    <string name="server_title">Where is your diary?</string>
+    <string name="server_hint">The address of the diary\'s website, the one you open in a browser.</string>
+    <string name="server_label">Address</string>
+    <string name="server_go">Continue</string>
+    <string name="server_not_an_address">That is not an address. It looks like https://diary.example.</string>
+    <string name="server_trying">Looking for the diary…</string>
+    <string name="server_no_answer">No diary answered at %1$s. Check the address, or tap Continue once more to keep it anyway.</string>
+
+    <string name="cannot_reach">The diary at %1$s cannot be reached right now.</string>
+    <string name="retry">Try again</string>
+    <string name="change_server">Change server</string>
+    <string name="no_app_for_link">No app opens this link.</string>
+    <string name="no_camera">No camera app was found.</string>
+    <string name="sending">Sending to your diary…</string>
+    <string name="not_shared">That could not be sent to the diary.</string>
+    <string name="downloading">Downloading %1$s</string>
+    <string name="not_downloaded">The download could not start.</string>
+
+    <string name="widget_quick">Quick log</string>
+    <string name="widget_quick_about">Buttons to log food, take a photo of a meal or record a memo.</string>
+    <string name="widget_today">Today</string>
+    <string name="widget_today_about">Today\'s energy and the ticks of Your day.</string>
+    <string name="widget_drink">A drink</string>
+    <string name="widget_drink_about">Logs a glass in one tap.</string>
+    <string name="quick_add">Log</string>
+    <string name="quick_photo">Photo</string>
+    <string name="quick_memo">Memo</string>
+    <string name="widget_connect">Tap to connect the widgets</string>
+    <string name="widget_waiting">waiting for the diary</string>
+    <string name="widget_your_day">Your day · %1$d of %2$d</string>
+    <string name="widget_drinks">Drinks</string>
+    <string name="widget_drink_failed">Not logged. Tap again.</string>
+    <string name="widget_drink_failed_short">Tap again</string>
+
+    <string name="shortcut_add">Log food</string>
+    <string name="shortcut_photo">Photo of a meal</string>
+    <string name="shortcut_memo">Voice memo</string>
+    <string name="update_fetching">Getting the new version…</string>
+    <string name="update_newest">This is the newest version.</string>
+    <string name="update_none">This server offers no newer version.</string>
+    <string name="update_elsewhere">Updates of this app come from where you installed it.</string>
+    <string name="update_unreachable">The new version could not be fetched. Try again later.</string>
+    <string name="update_broken">The file did not match its checksum, so nothing was installed.</string>
+    <string name="tab_today">Today</string>
+    <string name="tab_history">History</string>
+    <string name="tab_foods">Foods</string>
+    <string name="tab_trends">Trends</string>
+    <string name="tab_settings">Settings</string>
+    <string name="widget_routine">Daily routine</string>
+    <string name="widget_routine_about">Your medication and supplements of the moment, to tick off in one tap.</string>
+    <string name="widget_routine_head">%1$s · %2$d of %3$d</string>
+    <string name="widget_routine_all">All</string>
+    <string name="widget_routine_done">All ticked off for today</string>
+    <string name="widget_routine_none">No daily routine yet. Tap to give an item one.</string>
+    <string name="widget_routine_failed">Not saved. Tap again.</string>
+    <string name="update_installing">Installing the new version…</string>
+    <!-- The kinds of notification, as Android's settings list them for the app. -->
+    <string name="channel_log">Log reminders</string>
+    <string name="channel_routine">Daily routine reminders</string>
+    <string name="channel_weight">Weigh-in reminder</string>
+    <string name="channel_symptoms">Symptom follow-up</string>
+    <string name="channel_helper">Scheduled helpers</string>
+    <string name="channel_other">Other</string>
+
+</resources>

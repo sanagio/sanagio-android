@@ -1,0 +1,24 @@
+Sanagio is a diary for meals, symptoms, sleep, weight and mood that shows how they relate. This app is the Android client of the Sanagio service: it shows your diary from sanagio.com, or from another Sanagio server you name at first start, and adds what a browser cannot do.
+
+<b>What the app adds</b>
+
+* Four home screen widgets: today at a glance, quick log, a drink in one tap, and the daily routine of medication and supplements to tick off
+* Shortcuts on the icon: log food, photo of a meal, voice memo
+* Photos and texts shared from other apps go straight into the diary
+* Reminders as the app's own notifications, without Google's services
+* Today's page as it last was when there is no connection
+
+<b>The diary</b>
+
+* Log a meal in seconds: type a few words, repeat yesterday, tap a preset, scan a barcode, or take a photo and sort it out later
+* Symptoms, sleep, mood, weight, drinks, medication and the cycle beside the meals
+* Trends, a calendar and a summary of any period for a doctor's visit
+* English, German, French, Italian, Spanish and Dutch
+* You can encrypt your diary so that nobody but you can read your entries. The encryption code is public: https://github.com/sanagio/sanagio
+
+<b>Good to know</b>
+
+* You need an account on a Sanagio server. The diary itself is free.
+* An AI helper is optional and off by default.
+* No ads, no trackers, no analytics, and no Google services.
+* This app's source code is public. The Sanagio service it connects to is not open source.

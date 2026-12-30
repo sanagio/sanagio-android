@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The mark for a notification: the four pods alone, which Android tints;
+     how solid each is stays. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <group android:scaleX="0.23256" android:scaleY="0.23256" android:translateX="-0.674" android:translateY="-4.279">
+        <group android:pivotX="60" android:pivotY="100" android:scaleX="0.9" android:scaleY="0.62" android:rotation="76" android:translateX="-16" android:translateY="6">
+            <path android:pathData="M60,100 C52,90 46,64 46,46 C46,30 52,20 60,20 C68,20 74,30 74,46 C74,64 68,90 60,100 Z" android:fillColor="#ffffff" android:fillAlpha="0.28" />
+        </group>
+        <group android:pivotX="60" android:pivotY="100" android:scaleX="0.95" android:scaleY="0.8" android:rotation="46" android:translateX="-16" android:translateY="6">
+            <path android:pathData="M60,100 C52,90 46,64 46,46 C46,30 52,20 60,20 C68,20 74,30 74,46 C74,64 68,90 60,100 Z" android:fillColor="#ffffff" android:fillAlpha="0.48" />
+        </group>
+        <group android:pivotX="60" android:pivotY="100" android:scaleX="1" android:scaleY="0.93" android:rotation="16" android:translateX="-16" android:translateY="6">
+            <path android:pathData="M60,100 C52,90 46,64 46,46 C46,30 52,20 60,20 C68,20 74,30 74,46 C74,64 68,90 60,100 Z" android:fillColor="#ffffff" android:fillAlpha="0.72" />
+        </group>
+        <group android:pivotX="60" android:pivotY="100" android:scaleX="1" android:scaleY="1" android:rotation="-14" android:translateX="-16" android:translateY="6">
+            <path android:pathData="M60,100 C52,90 46,64 46,46 C46,30 52,20 60,20 C68,20 74,30 74,46 C74,64 68,90 60,100 Z" android:fillColor="#ffffff" />
+        </group>
+    </group>
+</vector>
