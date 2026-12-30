@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="11 27 86 86" role="img" aria-label="Sanagio">
+  <path d="M60 100 C52 90 46 64 46 46 C46 30 52 20 60 20 C68 20 74 30 74 46 C74 64 68 90 60 100 Z" transform="translate(-16 6) rotate(76 60 100) translate(60 100) scale(0.9 0.62) translate(-60 -100)" fill="#2f6f4e" opacity="0.28"/>
+  <path d="M60 100 C52 90 46 64 46 46 C46 30 52 20 60 20 C68 20 74 30 74 46 C74 64 68 90 60 100 Z" transform="translate(-16 6) rotate(46 60 100) translate(60 100) scale(0.95 0.8) translate(-60 -100)" fill="#2f6f4e" opacity="0.48"/>
+  <path d="M60 100 C52 90 46 64 46 46 C46 30 52 20 60 20 C68 20 74 30 74 46 C74 64 68 90 60 100 Z" transform="translate(-16 6) rotate(16 60 100) translate(60 100) scale(1 0.93) translate(-60 -100)" fill="#2f6f4e" opacity="0.72"/>
+  <path d="M60 100 C52 90 46 64 46 46 C46 30 52 20 60 20 C68 20 74 30 74 46 C74 64 68 90 60 100 Z" transform="translate(-16 6) rotate(-14 60 100) translate(60 100) scale(1 1) translate(-60 -100)" fill="#2f6f4e"/>
+</svg>

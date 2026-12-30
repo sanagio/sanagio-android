@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A bug in the diary itself or on the website
+    url: https://github.com/sanagio/sanagio/issues/new/choose
+    about: What happens in a browser too belongs to the diary, not to this app.
+  - name: A question, or an idea to talk through
+    url: https://github.com/sanagio/sanagio/discussions
+    about: Questions and ideas go to Discussions, where others can join in.
+  - name: A security problem
+    url: https://github.com/sanagio/sanagio/security/advisories/new
+    about: Please report it in private, not in a public issue.
