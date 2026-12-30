@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A test build's shortcuts: those of every build (src/main) and "Change
+     server", since only a test build asks which server it shows. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="add" android:enabled="true" android:icon="@drawable/ic_add" android:shortcutShortLabel="@string/shortcut_add">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.sanagio.app" android:targetClass="com.sanagio.app.MainActivity" android:data="fooddiary:/quick/add" />
+    </shortcut>
+    <shortcut android:shortcutId="photo" android:enabled="true" android:icon="@drawable/ic_camera" android:shortcutShortLabel="@string/shortcut_photo">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.sanagio.app" android:targetClass="com.sanagio.app.MainActivity" android:data="fooddiary:/snap" />
+    </shortcut>
+    <shortcut android:shortcutId="memo" android:enabled="true" android:icon="@drawable/ic_mic" android:shortcutShortLabel="@string/shortcut_memo">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.sanagio.app" android:targetClass="com.sanagio.app.MainActivity" android:data="fooddiary:/quick/memo" />
+    </shortcut>
+    <shortcut android:shortcutId="server" android:enabled="true" android:icon="@drawable/ic_add" android:shortcutShortLabel="@string/change_server">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.sanagio.app" android:targetClass="com.sanagio.app.MainActivity" android:data="fooddiary:/server" />
+    </shortcut>
+</shortcuts>

@@ -8,7 +8,7 @@ import java.io.File
 /**
  * The widgets' drawings at the sizes a home screen gives them: a grid of
  * four columns has cells of about 85, 180, 277 and 374 dp across and 100,
- * 214, 327 and 440 dp down (Vincent's phone), one of five about 60, 135,
+ * 214, 327 and 440 dp down (measured on a phone), one of five about 60, 135,
  * 210 and 285 across. They are held to what went wrong before they were
  * drawings: nothing may leave the widget, no words may lie over other
  * words, and a widget may not stand half empty.
@@ -178,7 +178,7 @@ class ArtTest {
 
     @Test
     fun todayCutsNoWordAtTheSizesItIsPlacedAt() {
-        // On Vincent's phone "Daily routine 7 of 13" was wrapped at four
+        // On a phone "Daily routine 7 of 13" was wrapped at four
         // cells by three and cut at four by one.
         for ((w, h) in listOf(374 to 100, 277 to 214, 374 to 214, 277 to 327, 374 to 327, 374 to 440)) {
             val art = TodayArt.draw(w.toFloat(), h.toFloat(), facts(usual), ArtShots.light, ArtShots.ink)

@@ -10,7 +10,4 @@
     <shortcut android:shortcutId="memo" android:enabled="true" android:icon="@drawable/ic_mic" android:shortcutShortLabel="@string/shortcut_memo">
         <intent android:action="android.intent.action.VIEW" android:targetPackage="com.sanagio.app" android:targetClass="com.sanagio.app.MainActivity" android:data="fooddiary:/quick/memo" />
     </shortcut>
-    <shortcut android:shortcutId="server" android:enabled="true" android:icon="@drawable/ic_add" android:shortcutShortLabel="@string/change_server">
-        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.sanagio.app" android:targetClass="com.sanagio.app.MainActivity" android:data="fooddiary:/server" />
-    </shortcut>
 </shortcuts>

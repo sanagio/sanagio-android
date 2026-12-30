@@ -41,10 +41,9 @@ object Tabs {
     /**
      * Whether a tab shows what a tap on it is meant to bring. For Today's
      * tab that is today itself: on the page of another day a tap leads
-     * back to today (Vincent, 2026-12-29: "pressing today when on another
-     * day overview should return to today"), where [atStart] takes every
-     * day for the tab's start. The other tabs are at home where they
-     * start. The day is the phone's, as the diary's own today is.
+     * back to today, where [atStart] takes every day for the tab's start.
+     * The other tabs are at home where they start. The day is the phone's,
+     * as the diary's own today is.
      */
     fun atHome(tab: Int, url: String?, today: String): Boolean {
         if (tab != TODAY) return atStart(tab, url)

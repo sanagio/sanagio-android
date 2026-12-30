@@ -137,7 +137,10 @@ class MainActivity : Activity() {
         buildTabs()
         keepClearOfBars(findViewById(R.id.root))
         findViewById<Button>(R.id.retry).setOnClickListener { retry() }
-        findViewById<Button>(R.id.change_server).setOnClickListener { openServerScreen() }
+        findViewById<Button>(R.id.change_server).apply {
+            visibility = if (Store.serverChoice) View.VISIBLE else View.GONE
+            setOnClickListener { openServerScreen() }
+        }
         snapPhoto = saved?.getString("snap")?.let(Uri::parse)
         chooserPhoto = saved?.getString("chooser")?.let(Uri::parse)
         if (saved != null) {
@@ -1490,7 +1493,7 @@ class MainActivity : Activity() {
             }
             Address.SERVER -> {
                 openServerScreen()
-                return true
+                return Store.serverChoice
             }
             Address.UPDATE -> {
                 update()
@@ -1619,6 +1622,7 @@ class MainActivity : Activity() {
     }
 
     private fun openServerScreen() {
+        if (!Store.serverChoice) return
         startActivity(Intent(this, ServerActivity::class.java))
     }
 

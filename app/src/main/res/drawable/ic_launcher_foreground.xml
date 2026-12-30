@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- The brand's mark in white: four pods fanned out from one foot, each more
-     solid than the one before (the server's internal/brand has the numbers,
-     from the designer's file). A group here scales, turns and moves its pod
+     solid than the one before (the numbers are those of the designer's
+     file). A group here scales, turns and moves its pod
      in that order about the foot at (60, 100), which is what the file's
      transforms say. The outer group sets the mark where the brand's app icon
      has it (0.92 of its size, in the middle): that icon's square of 124 is

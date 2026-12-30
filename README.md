@@ -8,7 +8,7 @@ The app is a web view on a Sanagio server's own pages, with what a browser canno
 
 This repository holds the Android app, under the Apache License 2.0. The Sanagio service it connects to is not open source. The code that encrypts a member's diary on the server is public in [sanagio/sanagio](https://github.com/sanagio/sanagio).
 
-The app asks at first start which server it shows; sanagio.com is filled in.
+A release build shows sanagio.com and asks nothing. A debug build asks at first start which server it shows, for a test against a server of one's own.
 
 ## Two editions
 
@@ -42,7 +42,7 @@ ANDROID_HOME=~/Android/Sdk ./build.sh :app:assembleFdroidRelease
 ./build.sh :app:testFdroidDebugUnitTest :app:lintFdroidRelease
 ```
 
-A release build is signed when `FOOD_DIARY_RELEASE_KEYSTORE` (a keystore with the alias `sanagio`) and `FOOD_DIARY_RELEASE_PASSWORD_FILE` (a file with its password) are set; without them it comes out unsigned. A debug build (`:app:assembleFdroidDebug`) may talk to a server without TLS, for a test at home; a release build may not.
+A release build is signed when `FOOD_DIARY_RELEASE_KEYSTORE` (a keystore with the alias `sanagio`) and `FOOD_DIARY_RELEASE_PASSWORD_FILE` (a file with its password) are set; without them it comes out unsigned. A debug build (`:app:assembleFdroidDebug`) asks for its server and may talk to one without TLS, for a test at home; a release build may not.
 
 The widgets are drawings. `FOOD_DIARY_ART=<folder> ./build.sh :app:testFdroidDebugUnitTest` writes a sheet of every widget at every size, light and dark, to look at without a phone.
 

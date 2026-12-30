@@ -13,7 +13,22 @@ object Store {
     private fun prefs(c: Context): SharedPreferences =
         c.applicationContext.getSharedPreferences("fooddiary", Context.MODE_PRIVATE)
 
-    fun server(c: Context): String = prefs(c).getString("server", "") ?: ""
+    /**
+     * The server the app shows. A build with a server of its own
+     * (BuildConfig.SERVER, every release build) shows that one and keeps
+     * it, so that what an earlier version held for another address (its
+     * token, its offline page) goes; a build without one shows what was
+     * typed on the server screen, "" before that.
+     */
+    fun server(c: Context): String {
+        val fixed = BuildConfig.SERVER
+        if (fixed.isEmpty()) return prefs(c).getString("server", "") ?: ""
+        setServer(c, fixed)
+        return fixed
+    }
+
+    /** Whether the server can be chosen: only in a build without one of its own. */
+    val serverChoice: Boolean get() = BuildConfig.SERVER.isEmpty()
 
     /** Another server is another diary: the token and what was fetched go. */
     fun setServer(c: Context, origin: String) {

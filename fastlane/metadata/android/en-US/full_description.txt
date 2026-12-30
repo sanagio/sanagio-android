@@ -1,4 +1,4 @@
-Sanagio is a diary for meals, symptoms, sleep, weight and mood that shows how they relate. This app is the Android client of the Sanagio service: it shows your diary from sanagio.com, or from another Sanagio server you name at first start, and adds what a browser cannot do.
+Sanagio is a diary for meals, symptoms, sleep, weight and mood that shows how they relate. This app is the Android client of the Sanagio service: it shows your diary from sanagio.com and adds what a browser cannot do.
 
 <b>What the app adds</b>
 
@@ -18,7 +18,7 @@ Sanagio is a diary for meals, symptoms, sleep, weight and mood that shows how th
 
 <b>Good to know</b>
 
-* You need an account on a Sanagio server. The diary itself is free.
+* You need an account on sanagio.com. The diary itself is free.
 * An AI helper is optional and off by default.
 * No ads, no trackers, no analytics, and no Google services.
 * This app's source code is public. The Sanagio service it connects to is not open source.

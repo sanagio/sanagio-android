@@ -36,8 +36,7 @@ class LoadingView @JvmOverloads constructor(context: Context, attrs: AttributeSe
 
     // The brand's mark: one outline, and for each pod how wide and long it
     // is, how far it is turned about its foot at (60, 100) and how solid it
-    // is (the server's internal/brand has the same numbers, from the
-    // designer's file). All four are then moved by (-16, 6); the mark's box
+    // is (the numbers are those of the designer's file). All four are then moved by (-16, 6); the mark's box
     // is 81 by 86 from (14, 27).
     private val pod = Path().apply {
         moveTo(60f, 100f)

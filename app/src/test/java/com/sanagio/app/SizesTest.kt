@@ -8,7 +8,7 @@ import org.junit.Test
 /**
  * What the widgets show at the sizes a home screen gives them. The widths
  * are those of one to four cells on a grid of four columns (about 85, 180,
- * 277 and 374 dp on Vincent's phone) and of five columns (about 60, 135,
+ * 277 and 374 dp, measured on a phone) and of five columns (about 60, 135,
  * 210, 285).
  */
 class SizesTest {

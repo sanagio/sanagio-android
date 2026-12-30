@@ -12,15 +12,21 @@ import java.net.HttpURLConnection
 import java.net.URL
 
 /**
- * The first screen, and the one "Change server" opens: where the diary
- * lives. The address is tried before it is kept; one that does not answer
- * can still be kept by asking twice, for a server that is down right now.
+ * Where the diary lives: the first screen of a build that has no server of
+ * its own (a test build; a release build shows sanagio.com and never comes
+ * here), and the one "Change server" opens. The address is tried before it
+ * is kept; one that does not answer can still be kept by asking twice, for
+ * a server that is down right now.
  */
 class ServerActivity : Activity() {
     private var failed = ""
 
     override fun onCreate(saved: Bundle?) {
         super.onCreate(saved)
+        if (!Store.serverChoice) {
+            finish()
+            return
+        }
         setContentView(R.layout.activity_server)
         val field = findViewById<EditText>(R.id.address)
         val go = findViewById<Button>(R.id.go)

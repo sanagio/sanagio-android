@@ -26,8 +26,8 @@ android {
         applicationId = "com.sanagio.app"
         minSdk = 29
         targetSdk = 36
-        versionCode = 24
-        versionName = "0.8"
+        versionCode = 25
+        versionName = "0.8.1"
         buildConfigField("String", "COMMIT", "\"$commit\"")
     }
 
@@ -80,8 +80,28 @@ android {
         }
     }
 
+    // Nothing in the file may depend on where or by whom it was built: a
+    // build of the same tag elsewhere (F-Droid's) has to come out the same
+    // file. So no block of dependency data in the signature (which only
+    // Google can read, and F-Droid's scanner refuses), and below, in the
+    // release build, no note of the git checkout it was built in.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+
     buildTypes {
+        debug {
+            // A test build asks which server it shows (ServerActivity), for
+            // a test against a laptop at home.
+            buildConfigField("String", "SERVER", "\"\"")
+        }
         release {
+            // The server a release build shows, without asking: the server
+            // screen stays away until it is decided how a server of one's
+            // own is offered (2026-12-30). Empty brings the screen back.
+            buildConfigField("String", "SERVER", "\"https://sanagio.com\"")
+            vcsInfo.include = false
             // Not shrunk: the app has no library to drop, and a shrinker's
             // renaming is one more thing nothing here can run.
             isMinifyEnabled = false
