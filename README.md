@@ -30,11 +30,12 @@ The Android app of [Sanagio](https://sanagio.com), a diary for meals, symptoms, 
 The app is a web view on the diary's own pages at sanagio.com, with what a browser cannot do around it: widgets, shortcuts, a share target, notifications of its own, and today's page without a connection. It uses no library at run time and no Google services.
 
 <p align="center">
-  <img src=".github/assets/diary-today.webp" width="230" alt="Today in the diary: what is done of the day, energy and the three macronutrients">
-  <img src=".github/assets/diary-meals.webp" width="230" alt="The meals of a day with their foods and values">
-  <img src=".github/assets/diary-trends.webp" width="230" alt="Trends: a month of the diary in charts">
+  <img src=".github/assets/app-today.webp" width="200" alt="Today: what is done of the day, energy and the three macronutrients, with the app's tab bar below">
+  <img src=".github/assets/app-meals.webp" width="200" alt="The meals of a day with their foods and energy">
+  <img src=".github/assets/app-history.webp" width="200" alt="History: a month as a calendar of rings, with marks for symptoms and the cycle">
+  <img src=".github/assets/app-trends.webp" width="200" alt="Trends: a week's energy and macronutrients in charts">
 </p>
-<p align="center"><sub>The diary's pages as the app shows them, here from its demo diary.</sub></p>
+<p align="center"><sub>The app on an Android 16 phone (an emulator), signed in to a diary of made-up days.</sub></p>
 
 ## Get it
 

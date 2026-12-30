@@ -43,7 +43,7 @@
     <string name="shortcut_memo">Voice memo</string>
     <string name="update_fetching">Getting the new version…</string>
     <string name="update_newest">This is the newest version.</string>
-    <string name="update_none">This server offers no newer version.</string>
+    <string name="update_none">There is no newer version.</string>
     <string name="update_elsewhere">Updates of this app come from where you installed it.</string>
     <string name="update_unreachable">The new version could not be fetched. Try again later.</string>
     <string name="update_broken">The file did not match its checksum, so nothing was installed.</string>

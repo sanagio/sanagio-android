@@ -36,7 +36,7 @@
     <string name="shortcut_memo">Nota de voz</string>
     <string name="update_fetching">Obteniendo la nueva versión…</string>
     <string name="update_newest">Esta es la versión más reciente.</string>
-    <string name="update_none">Este servidor no ofrece una versión más reciente.</string>
+    <string name="update_none">No hay una versión más reciente.</string>
     <string name="update_elsewhere">Las actualizaciones de esta app llegan desde donde la instalaste.</string>
     <string name="update_unreachable">No se pudo obtener la nueva versión. Inténtalo más tarde.</string>
     <string name="update_broken">El archivo no coincidía con su suma de comprobación, así que no se instaló nada.</string>

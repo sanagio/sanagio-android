@@ -36,7 +36,7 @@
     <string name="shortcut_memo">Sprachmemo</string>
     <string name="update_fetching">Die neue Version wird geholt …</string>
     <string name="update_newest">Das ist die neueste Version.</string>
-    <string name="update_none">Dieser Server bietet keine neuere Version an.</string>
+    <string name="update_none">Es gibt keine neuere Version.</string>
     <string name="update_elsewhere">Updates dieser App kommen von dort, wo du sie installiert hast.</string>
     <string name="update_unreachable">Die neue Version konnte nicht geholt werden. Versuche es später noch einmal.</string>
     <string name="update_broken">Die Datei passte nicht zu ihrer Prüfsumme, deshalb wurde nichts installiert.</string>

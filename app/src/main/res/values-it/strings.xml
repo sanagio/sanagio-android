@@ -36,7 +36,7 @@
     <string name="shortcut_memo">Memo vocale</string>
     <string name="update_fetching">Recupero della nuova versione…</string>
     <string name="update_newest">Questa è la versione più recente.</string>
-    <string name="update_none">Questo server non offre una versione più recente.</string>
+    <string name="update_none">Non c\'è una versione più recente.</string>
     <string name="update_elsewhere">Gli aggiornamenti di questa app arrivano da dove l\'hai installata.</string>
     <string name="update_unreachable">Non è stato possibile recuperare la nuova versione. Riprova più tardi.</string>
     <string name="update_broken">Il file non corrispondeva al suo checksum, quindi non è stato installato nulla.</string>

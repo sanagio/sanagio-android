@@ -36,7 +36,7 @@
     <string name="shortcut_memo">Spraakmemo</string>
     <string name="update_fetching">De nieuwe versie ophalen…</string>
     <string name="update_newest">Dit is de nieuwste versie.</string>
-    <string name="update_none">Deze server biedt geen nieuwere versie aan.</string>
+    <string name="update_none">Er is geen nieuwere versie.</string>
     <string name="update_elsewhere">Updates van deze app komen van waar je hem hebt geïnstalleerd.</string>
     <string name="update_unreachable">De nieuwe versie kon niet worden opgehaald. Probeer het later opnieuw.</string>
     <string name="update_broken">Het bestand kwam niet overeen met de controlesom, dus er is niets geïnstalleerd.</string>
